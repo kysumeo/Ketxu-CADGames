@@ -1,6 +1,6 @@
 # Ketxu's Tools - kCADGames (DINO for AutoCAD)
 
-[![Download Latest](https://img.shields.io/github/v/release/kysumeo/Ketxu-CADGames?label=Download%20Latest&color=00d28c&style=for-the-badge)](https://github.com/kysumeo/Ketxu-CADGames/releases/latest)
+[![Download Latest](https://img.shields.io/badge/Download-Latest%20Release%20(.VLX)-00d28c?style=for-the-badge)](https://github.com/kysumeo/Ketxu-CADGames/releases/latest)
 [![AutoCAD](https://img.shields.io/badge/AutoCAD-.NET%204.8%20%7C%208.0%20%7C%2010.0-0696D7?style=for-the-badge)](https://github.com/kysumeo/Ketxu-CADGames)
 [![License](https://img.shields.io/badge/License-Freeware%20(Non--Commercial)-f59e0b?style=for-the-badge)](./LICENSE)
 
@@ -63,7 +63,7 @@
 
 | Phiên bản | Ngày phát hành | Nội dung cập nhật |
 | :--- | :--- | :--- |
-| **v1.3** | 13/12/2026 | Tách kiến trúc Dino, bẫy nước, cát, vực rộng, chuột phải, vị trí Tỉnh Thành |
+| **v1.3** | 13/12/2026 | Tach kien truc DINO, bay nuoc/cat, vuc rong, chuot phai nhay & vi tri Tinh/TP |
 | **v1.2** | 13/12/2026 | Zoom CAD real-time, giãn nhịp dị biến, BXH Popup |
 | **v1.1** | 13/12/2026 | Nâng cấp vật lý, 4 Boost, địa hình & FATAL Rush |
 | **v1.0** | 13/12/2026 | Ban dau tien - Dino Run |
