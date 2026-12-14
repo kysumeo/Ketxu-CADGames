@@ -1,0 +1,68 @@
+KETXU'S TOOLS - kCADGames (DINO FOR AUTOCAD)
+GIẤY PHÉP SỬ DỤNG PHẦN MỀM MIỄN PHÍ PHI THƯƠNG MẠI (FREEWARE LICENSE)
+Copyright (c) 2026 @Kỹ sư Méo (Nguyễn Sơn Tùng / Ketxu). All rights reserved.
+
+================================================================================
+PHẦN 1: ĐIỀU KHOẢN SỬ DỤNG PHẦN MỀM (@Kỹ sư Méo)
+================================================================================
+
+1. QUYỀN ĐƯỢC PHÉP (PERMITTED USE)
+   - Bất kỳ cá nhân hoặc tổ chức nào đều được phép tải về, cài đặt, sử dụng và
+     chia sẻ nguyên trạng gói phát hành (.VLX) của phần mềm này hoàn toàn MIỄN PHÍ
+     cho mục đích cá nhân, học tập và giải trí phi thương mại.
+   - Khi chia sẻ lại phần mềm, bắt buộc phải giữ nguyên tên gọi, thông tin tác giả
+     "@Kỹ sư Méo" và đính kèm nguyên vẹn file giấy phép (LICENSE) này.
+
+2. CÁC HÀNH VI NGHIÊM CẤM (RESTRICTIONS)
+   Bạn KHÔNG được phép:
+   - Dịch ngược (decompile), giải mã (disassemble), kỹ thuật đảo ngược (reverse
+     engineer) hoặc tìm cách trích xuất, chỉnh sửa mã nguồn từ file .VLX / .DLL.
+   - Sửa đổi, tạo bản phái sinh (mod/crack), xóa bỏ hoặc thay đổi dòng bản quyền
+     "@Kỹ sư Méo", thông tin phiên bản hay cơ chế bảo vệ của phần mềm.
+   - Bán, cho thuê, đóng gói lại để kinh doanh hoặc sử dụng phần mềm cho bất kỳ
+     mục đích thương mại nào nếu chưa có sự đồng ý bằng văn bản của tác giả.
+
+3. MIỄN TRỪ TRÁCH NHIỆM (DISCLAIMER)
+   Phần mềm được cung cấp theo nguyên trạng ("AS IS"), không kèm theo bất kỳ bảo
+   đảm nào dù rõ ràng hay ngụ ý. Tác giả không chịu trách nhiệm đối với bất kỳ
+   thiệt hại trực tiếp hoặc gián tiếp nào phát sinh từ việc sử dụng phần mềm.
+
+================================================================================
+PHẦN 2: GHI NHẬN BẢN QUYỀN BÊN THỨ BA (THIRD-PARTY ATTRIBUTION)
+================================================================================
+
+Phần mềm này sử dụng hiệu ứng âm thanh và lấy cảm hứng tạo hình nhân vật từ
+trò chơi T-Rex Runner (Chrome Dino) của dự án mã nguồn mở Chromium. Các thành
+phần này thuộc bản quyền của The Chromium Authors và tuân thủ giấy phép BSD
+3-Clause dưới đây. Dự án này độc lập và không có liên kết hay được bảo trợ bởi
+Google LLC hoặc dự án Chromium.
+
+--- Chromium T-Rex Runner License (BSD 3-Clause) ---
+
+Copyright (c) 2014 The Chromium Authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following disclaimer
+     in the documentation and/or other materials provided with the
+     distribution.
+   * Neither the name of Google Inc. nor the names of its
+     contributors may be used to endorse or promote products derived from
+     this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
